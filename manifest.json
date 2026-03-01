@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "智能文本助手",
+  "version": "1.0.0",
+  "description": "在网页中选中文本后，提供解释、翻译、朗读、润色及一键替换等能力的简洁悬浮工具条。",
+  "icons": {
+    "128": "plugin.png"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "contentScript.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "action": {
+    "default_title": "智能文本助手",
+    "default_icon": {
+      "128": "plugin.png"
+    }
+  }
+}

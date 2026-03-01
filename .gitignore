@@ -1,0 +1,11 @@
+# 本地配置，内含 API Key，切勿提交
+config.js
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
+.idea
+.vscode
+*.swp
+*.swo
